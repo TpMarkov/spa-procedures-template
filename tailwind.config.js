@@ -1,0 +1,81 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        stone: {
+          50: "#fafaf9",
+          100: "#f5f5f4",
+          200: "#e7e5e4",
+          300: "#d6d3d1",
+          400: "#a8a29e",
+          500: "#78716c",
+          600: "#57534e",
+          700: "#44403c",
+          800: "#292524",
+          900: "#1c1917",
+        },
+        sand: {
+          50: "#fdfcfb",
+          100: "#f7f5f2",
+          200: "#efe9e1",
+          300: "#e6dccf",
+          400: "#d5c4a9",
+          500: "#c4b29d",
+          600: "#b09a85",
+          700: "#968273",
+          800: "#7d6d62",
+          900: "#685a51",
+        },
+        bamboo: {
+          50: "#f6f7f4",
+          100: "#e9ebe5",
+          200: "#d3d9cb",
+          300: "#b5c0a7",
+          400: "#94a37d",
+          500: "#75865b",
+          600: "#5c6b48",
+          700: "#48553b",
+          800: "#3b4532",
+          900: "#313a2c",
+        },
+        charcoal: {
+          50: "#f6f6f6",
+          100: "#e7e7e7",
+          200: "#d1d1d1",
+          300: "#b0b0b0",
+          400: "#888888",
+          500: "#6d6d6d",
+          600: "#5d5d5d",
+          700: "#4f4f4f",
+          800: "#454545",
+          900: "#1a1a1a",
+        },
+      },
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+        display: ["Cormorant Garamond", "serif"],
+      },
+      container: {
+        center: true,
+        padding: {
+          DEFAULT: "1rem",
+          sm: "2rem",
+          lg: "4rem",
+          xl: "5rem",
+          "2xl": "6rem",
+        },
+      },
+      spacing: {
+        128: "32rem",
+        144: "36rem",
+      },
+    },
+  },
+  plugins: [],
+};
